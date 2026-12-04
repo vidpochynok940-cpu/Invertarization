@@ -25,20 +25,36 @@ button{
   height: 50px;
 }
 table {
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   width: 100%;
   margin: 20px 0;
   background-color: white;
+  border: 1px solid black;
+  border-radius: 12px;
+  overflow: hidden; /* обрезает углы ячеек по скруглению */
 }
 
 th, td {
-  border: 1px solid black;
   padding: 10px;
   text-align: center;
-  background-color: white;
   color: black;
+  border-right: 1px solid black;
+  border-bottom: 1px solid black;
 }
+
+/* убираем лишние линии у внешнего края */
+th:last-child, td:last-child { border-right: none; }
+tr:last-child td { border-bottom: none; }
 
 th {
   font-weight: bold;
+  background: linear-gradient(90deg, #bdbdbd, white, #bdbdbd);
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite alternate;
+}
+
+@keyframes shimmer {
+  from { background-position: 0% 0; }
+  to   { background-position: 100% 0; }
 }
