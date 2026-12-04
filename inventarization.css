@@ -53,8 +53,3 @@ th {
   background-size: 200% 100%;
   animation: shimmer 3s ease-in-out infinite alternate;
 }
-
-@keyframes shimmer {
-  from { background-position: 0% 0; }
-  to   { background-position: 100% 0; }
-}
