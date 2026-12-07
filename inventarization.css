@@ -51,6 +51,32 @@ button{
   background: transparent;
   color: black;
 }
+
+.modal_content form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal_content input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.modal_content select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.modal_content form button{
+  margin: 8px 0 0;
+  width: 100%;
+
+}
 .logo {
   width: 50px;
   height: 50px;
