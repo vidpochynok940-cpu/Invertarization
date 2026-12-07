@@ -18,9 +18,10 @@ button{
   margin-left: auto;
 }
 
-.button::after {
+#openModal::after {
   content: " +";
 }
+
 .logo {
   width: 50px;
   height: 50px;
