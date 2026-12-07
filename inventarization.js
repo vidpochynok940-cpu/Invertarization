@@ -1,11 +1,28 @@
 const modal = document.getElementById('modal');
-const openBtn = document.getElementById('openModal');
-const closeBtn = document.getElementById('closeModal');
+const form = document.getElementById('deviceForm');
 
-openBtn.addEventListener('click', () => {
+function openModal() {
   modal.hidden = false;
-});
+}
 
-closeBtn.addEventListener('click', () => {
+function closeModal() {
   modal.hidden = true;
+  form.reset();
+}
+
+document.getElementById('openModal').addEventListener('click', openModal);
+document.getElementById('closeModal').addEventListener('click', closeModal);
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+
+  const number = form.elements.number.value;
+  const name = form.elements.name.value;
+  const choice = form.elements.choice.value;   // "add" или "no"
+
+  if (choice === 'add') {
+    console.log('Додаємо:', number, name);
+  }
+
+  closeModal();
 });
