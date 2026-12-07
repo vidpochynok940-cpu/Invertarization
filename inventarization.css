@@ -65,6 +65,18 @@ button{
   border-radius: 8px;
 }
 
+.modal__content select {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid purple;
+  border-radius: 8px;
+}
+
+.modal__label{
+  background: purple;
+  border-color: purple;
+}
+
 .modal__actions {
   display: flex;           
   gap: 10px;
