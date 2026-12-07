@@ -49,7 +49,7 @@ button{
   padding: 2px 12px;
   font-size: 24px;
   background: transparent;
-  color: black;
+  color: purple;
 }
 
 .modal__content form {
@@ -65,21 +65,21 @@ button{
   border-radius: 8px;
 }
 
-.modal_actions {
+.modal__actions {
   display: flex;           
   gap: 10px;
 }
 
 .modal__actions-button {
-  background: purple;
+  background: black;
   color: white;
-  border: 1px solid purple;  
+  border: 1px solid black;  
 }
 
 .button-secondary {
   background: white;
-  color: purple;
-  border: 1px solid purple;
+  color: black;
+  border: 1px solid black;
 }
 
 .logo {
