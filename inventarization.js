@@ -12,13 +12,13 @@ function closeModal() {
 
 document.getElementById('openModal').addEventListener('click', openModal);
 document.getElementById('closeModal').addEventListener('click', closeModal);
+document.getElementById('cancelButton').addEventListener('click', closeModal);
 
 form.addEventListener('submit', (e) => {
   e.preventDefault();
 
   const number = form.elements.number.value;
   const name = form.elements.name.value;
-  const choice = form.elements.choice.value;   // "add" или "no"
 
   if (choice === 'add') {
     console.log('Додаємо:', number, name);

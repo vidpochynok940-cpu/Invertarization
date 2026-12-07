@@ -65,17 +65,16 @@ button{
   border: 1px solid #ccc;
 }
 
-.modal_content select {
-  padding: 10px;
-  font-size: 16px;
-  border-radius: 8px;
-  border: 1px solid #ccc;
-}
-
 .modal_content form button{
   margin: 8px 0 0;
   width: 100%;
 
+}
+
+.button-secondary {
+background: white;
+color: black;
+border: 1px solid black;
 }
 .logo {
   width: 50px;
