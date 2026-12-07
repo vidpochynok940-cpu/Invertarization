@@ -52,36 +52,34 @@ button{
   color: black;
 }
 
-/* ===== Форма в модалке ===== */
 .modal__content form {
   display: flex;
-  flex-direction: column;   /* поля друг под другом */
+  flex-direction: column;   
   gap: 12px;
 }
 
 .modal__content input {
   padding: 10px;
   font-size: 16px;
-  border: 1px solid black;
+  border: 1px solid purple;
   border-radius: 8px;
 }
 
-.modal__actions {
-  display: flex;            /* кнопки в ряд */
+.modal_actions {
+  display: flex;           
   gap: 10px;
-  margin-top: 8px;
 }
 
-.modal__actions button {
-  flex: 1;                  /* делят ширину поровну */
-  margin: 0;              
- margin-left: auto 
+.modal__actions-button {
+  background: purple;
+  color: white;
+  border: 1px solid purple;  
 }
 
 .button-secondary {
   background: white;
-  color: black;
-  border: 1px solid black;
+  color: purple;
+  border: 1px solid purple;
 }
 
 .logo {
