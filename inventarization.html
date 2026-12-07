@@ -10,6 +10,19 @@
   <body>
     <img src="favicon.svg" alt="Логотип" class="logo">
     <button class="button">Додати</button>
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h2>Новая запись</h2>
+    <form id="form">
+      <input type="text" id="name" placeholder="Название" required>
+      <input type="number" id="qty" placeholder="Количество" required>
+      <div class="modal-buttons">
+        <button type="button" id="cancel">Отмена</button>
+        <button type="submit">Сохранить</button>
+      </div>
+    </form>
+  </div>
+</div>
 <table>
   <tr>
     <th>ID</th>
