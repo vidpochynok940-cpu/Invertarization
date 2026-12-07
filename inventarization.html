@@ -30,5 +30,18 @@
     <td></td>
   </tr>
 </table>
+<div class="modal" id="modal" hidden>
+  <div class="modal__content">
+    <h2>Додати пристрій</h2>
+    <form id="deviceForm">
+      <input type="text" name="number" placeholder="Номер пристрою" required>
+      <input type="text" name="name" placeholder="Назва пристрою" required>
+      <label><input type="checkbox" name="writtenOff"> Списаний</label>
+      <label><input type="checkbox" name="inRepair"> У ремонті</label>
+      <button type="submit" class="button">Зберегти</button>
+    </form>
+    <button type="button" class="modal__close" id="closeModal">×</button>
+  </div>
+</div>
   </body>
   </html>
