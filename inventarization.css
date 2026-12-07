@@ -79,7 +79,7 @@ table {
   background-color: white;
   border: 1px solid black;
   border-radius: 12px;
-  overflow: hidden; /* обрезает углы ячеек по скруглению */
+  overflow: hidden; 
 }
 
 th, td {
@@ -90,7 +90,6 @@ th, td {
   border-bottom: 1px solid black;
 }
 
-/* убираем лишние линии у внешнего края */
 th:last-child, td:last-child { border-right: none; }
 tr:last-child td { border-bottom: none; }
 
