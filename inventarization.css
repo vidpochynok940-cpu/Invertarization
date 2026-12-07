@@ -75,6 +75,7 @@ button{
 .modal__label{
   background: purple;
   border-color: purple;
+  gap: 12px;
 }
 
 .modal__actions {
