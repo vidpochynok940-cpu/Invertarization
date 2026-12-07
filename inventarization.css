@@ -14,43 +14,8 @@ button{
   margin-left: auto;
 }
 
-.modal {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.5);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.modal[hidden] { display: none; }
-
-.modal__content {
-  position: relative;
-  background: white;
-  padding: 24px;
-  border-radius: 12px;
-  width: 360px;
-  max-width: 90%;
-}
-.modal__content form {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-.modal__content input[type="text"] {
-  padding: 10px;
-  font-size: 16px;
-}
-.modal__close {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  padding: 4px 12px;
-  margin: 0;
-  font-size: 22px;
-  background: transparent;
-  color: black;
-}
+.button::after {
+  content: " +";
 }
 .logo {
   position: absolute;
@@ -67,7 +32,7 @@ table {
   background-color: white;
   border: 1px solid black;
   border-radius: 12px;
-  overflow: hidden; 
+  overflow: hidden; /* обрезает углы ячеек по скруглению */
 }
 
 th, td {
@@ -78,6 +43,7 @@ th, td {
   border-bottom: 1px solid black;
 }
 
+/* убираем лишние линии у внешнего края */
 th:last-child, td:last-child { border-right: none; }
 tr:last-child td { border-bottom: none; }
 
