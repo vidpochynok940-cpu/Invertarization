@@ -22,10 +22,11 @@
           <input type="text" name="number" placeholder="Номер пристрою" required>
           <input type="text" name="name" placeholder="Назва" required>
           <label>
-            Списаний:
+            Стан:
             <select name="writtenOff">
-              <option value="no">Ні</option>
-              <option value="yes">Так</option>
+              <option value="scrapped">Списаний</option>
+              <option value="working">Робочий</option>
+              <option value="inRepair">У ремонті</option>
             </select>
           </label>
           <div class="modal__actions">
@@ -44,13 +45,11 @@
       <th>ID</th>
       <th>Номер пристрою</th>
       <th>Назва пристрою</th>
-      <th>Списаний</th>
-      <th>У ремонті</th>
+      <th>Стан (у ремонті/списаний/робочий)</th>
       <th>Редагувати</th>
       <th>Видалити</th>
     </tr>
     <tr>
-      <td></td>
       <td></td>
       <td></td>
       <td></td>
