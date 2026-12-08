@@ -19,10 +19,12 @@ form.addEventListener('submit', (e) => {
 
   const number = form.elements.number.value;
   const name = form.elements.name.value;
+  const writtenOff = form.elements.writtenOff.value;
 
-  if (choice === 'add') {
-    console.log('Додаємо:', number, name);
-  }
+  // if (choice === 'add') {
+  //   console.log('Додаємо:', number, name, writtenOff);
+  // }
 
   closeModal();
+  console.log('Форма відправлена', { number, name, writtenOff });
 });
