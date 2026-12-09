@@ -26,5 +26,13 @@ form.addEventListener('submit', (e) => {
   // }
 
   closeModal();
-  console.log('Форма відправлена', { number, name, writtenOff });
+  // console.log('Форма відправлена', { number, name, writtenOff });
+  //http://127.0.0.1:5000/
+  // fetch('http://127.0.0.1:5000/', {
+  //   method: 'POST',
+  //   headers: {
+  //     'Content-Type': 'application/json'
+  //   },
+  //   body: JSON.stringify({ number, name, writtenOff })
+  // });  
 });
