@@ -35,4 +35,5 @@ form.addEventListener('submit', (e) => {
   //   },
   //   body: JSON.stringify({ number, name, writtenOff })
   // });  
+  //url: 'http://127.0.0.1:5000/'...
 });
