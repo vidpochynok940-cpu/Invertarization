@@ -1,3 +1,15 @@
+const inventory = [];
+
+
+document.addEventListener('DOMContentLoaded', () => {
+  fetch('http://127.0.0.1:5000/inventory')
+    .then(response => response.json())
+    .then(data => {
+      console.log('Devices:', data);
+      inventory.push(data);
+    });
+});
+
 const modal = document.getElementById('modal');
 const form = document.getElementById('deviceForm');
 
@@ -37,3 +49,5 @@ form.addEventListener('submit', (e) => {
   // });  
   //url: 'http://127.0.0.1:5000/'...
 });
+
+// inventory.map((item) => {})
