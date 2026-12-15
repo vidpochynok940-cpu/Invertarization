@@ -18,6 +18,11 @@ button{
   margin-left: auto;
 }
 
+td button {
+  padding: 6px 12px;
+  font-size: 14px;
+  margin: 0 auto;
+}
 #openModal::after {
   content: " +";
 }

@@ -36,28 +36,22 @@
         </form>
       </div>
     </div>
-
-    <script src="inventarization.js"></script>
   </header>
 
   <table>
-    <tr>
-      <th>ID</th>
-      <th>Номер пристрою</th>
-      <th>Назва пристрою</th>
-      <th>Стан (у ремонті/списаний/робочий)</th>
-      <th>Редагувати</th>
-      <th>Видалити</th>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Номер пристрою</th>
+        <th>Назва пристрою</th>
+        <th>Стан (у ремонті/списаний/робочий)</th>
+        <th>Редагувати</th>
+        <th>Видалити</th>
+      </tr>
+    </thead>
+    <tbody id="inventoryBody"></tbody>
   </table>
+  <script src="inventarization.js"></script>
 </body>
 
 </html>
